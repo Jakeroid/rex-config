@@ -1,5 +1,9 @@
 # Project agent instructions
 
+## Purpose
+
+Build the user's Rex config, based on their WezTerm config (https://github.com/Jakeroid/wezterm-config). See `README.md`.
+
 ## Logs
 
 This project keeps two append-only logs in `docs/`:

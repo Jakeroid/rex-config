@@ -25,3 +25,9 @@ Template:
 - Decision: recreate the local repo with `--object-format=sha256` and replay the existing commits (same messages, dates and content)
 - Alternatives: recreate the GitHub repo as SHA-1 (keeps wider tool compatibility, but means deleting the remote repo)
 - Status: accepted
+
+## D-003 · 2026-12-04 · Repo layout mirrors ~/.config/rex
+- Context: need a place for the Rex config; the WezTerm repo is cloned straight into `~/.config/wezterm`
+- Decision: repo root holds the Rex config files (`init.lua`, `keybindings.lua`, `nvim_integration.lua`), so it can be cloned or symlinked as `~/.config/rex`; split files mirror the WezTerm repo
+- Alternatives: single `init.lua`; config in a subfolder (e.g. `rex/`)
+- Status: accepted
