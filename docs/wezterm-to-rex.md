@@ -11,7 +11,7 @@ Appearance is set in the Rex app's Settings, not in a file.
 | WezTerm | Rex | Status |
 |---|---|---|
 | Cmd+C / Cmd+V: `<leader>y` / `<leader>p` in (n)vim, else copy/paste | Custom actions `copy_or_send_leader_y`, `paste_or_send_leader_p` (`nvim_integration.lua`) | Drafted, not tried live |
-| Cmd+N: prompt for name, new workspace | Custom action `new_named_session` (a workspace ≈ a Rex session) | Drafted, not tried live |
+| Cmd+N: prompt for name, new workspace (or switch to it if it exists) | Rex default `session.new` (unnamed session, auto label); rename with `session.rename`, switch with Go to Anything. Custom action removed, see D-005 | Default, not bound |
 | Cmd+Shift+F: fuzzy workspaces + tabs | `pane.go_to` (Go to Anything) | Drafted |
 | Cmd+W: close pane (with confirm) | Rex default `client.close`; no confirm, but Cmd+Shift+T reopens | Default, not bound |
 | Cmd+Shift+N: new window | Rex default `client.window.new` | Default, not bound |

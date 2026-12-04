@@ -11,6 +11,10 @@ This project keeps two append-only logs in `docs/`:
 - `docs/decisions.md`: why we chose something.
 - `docs/history.md`: what was done, and when.
 
+## Tasks
+
+Open work lives in `docs/tasks/`, one file per task (`NNN-short-slug.md`, see D-004). Check it at the start of a session.
+
 ## Rules
 
 1. At the start of a session, read `docs/decisions.md` and the last ~10 entries of `docs/history.md`.

@@ -31,3 +31,15 @@ Template:
 - Decision: repo root holds the Rex config files (`init.lua`, `keybindings.lua`, `nvim_integration.lua`), so it can be cloned or symlinked as `~/.config/rex`; split files mirror the WezTerm repo
 - Alternatives: single `init.lua`; config in a subfolder (e.g. `rex/`)
 - Status: accepted
+
+## D-004 · 2026-12-04 · AI task files in docs/tasks/
+- Context: the config review produced follow-up items; want them tracked as separate tasks for AI sessions
+- Decision: one Markdown file per task in `docs/tasks/`, named `NNN-short-slug.md`, with Status, Source, Problem, Do and Done-when fields
+- Alternatives: `tasks/ai/` or `ai-tasks/` at repo root; a single TODO list file
+- Status: accepted
+
+## D-005 · 2026-12-04 · Use Rex default Cmd+N instead of named-session prompt
+- Context: the custom `new_named_session` action (Cmd+N) mimicked WezTerm's named workspace but always created a session, even when one with that name existed (review item 1). Rex already has New Session, Rename Session and Go to Anything
+- Decision: remove the custom Cmd+N binding and action; use Rex's default New Session (`session.new`); rename and switch with Rex's built-in actions. Trial; revisit if it doesn't fit
+- Alternatives: prompt for a name and switch if it exists (WezTerm parity, ~8 more lines); keep the current prompt (creates duplicates)
+- Status: accepted

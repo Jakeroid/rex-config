@@ -37,3 +37,18 @@ Template:
 - Did: compared https://github.com/Jakeroid/wezterm-config with the Rex docs and wrote `docs/wezterm-to-rex.md`; drafted `init.lua`, `keybindings.lua`, `nvim_integration.lua` (Neovim-aware Cmd+C/Cmd+V, Cmd+N named session, Cmd+Shift+F Go to Anything); `rex config check ./init.lua` passes (4 bindings, 3 actions, no errors). Not installed to `~/.config/rex` and not tried live
 - Decisions: D-003
 - Next: install to `~/.config/rex`, `rex config reload`, test the bindings; set appearance in Rex Settings
+
+## 2026-12-04 · Config review and task folder
+- Did: ran a read-only review of the Rex config (no confirmed bugs; main gap: Cmd+N duplicates an existing session name instead of switching to it); created `docs/tasks/` with `001-update-stale-logs.md` and `002-exact-nvim-detection.md` from review items 3 and 4
+- Decisions: D-004
+- Next: work through `docs/tasks/`; decide on other review items (Cmd+N switch-if-exists, mapping doc gaps, silent prompt failure)
+
+## 2026-12-04 · Switch Cmd+N to Rex default
+- Did: removed the `new_named_session` action and its `cmd+n` binding from `keybindings.lua`; noted Cmd+N under Rex defaults; updated the Cmd+N row in `docs/wezterm-to-rex.md`
+- Decisions: D-005
+- Next: reload and try Cmd+N live; confirm in the Rex menu bar that New Session is on Cmd+N
+
+## 2026-12-04 · Point AGENTS.md to docs/tasks/
+- Did: added a Tasks section to `AGENTS.md` pointing to `docs/tasks/`; committed and pushed the review follow-ups, task files and Cmd+N change
+- Decisions: D-004
+- Next: try Cmd+N live; work through `docs/tasks/` (001, 002)
