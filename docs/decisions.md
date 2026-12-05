@@ -43,3 +43,15 @@ Template:
 - Decision: remove the custom Cmd+N binding and action; use Rex's default New Session (`session.new`); rename and switch with Rex's built-in actions. Trial; revisit if it doesn't fit
 - Alternatives: prompt for a name and switch if it exists (WezTerm parity, ~8 more lines); keep the current prompt (creates duplicates)
 - Status: accepted
+
+## D-006 · 2026-12-05 · Unbind Cmd+Shift+F, use Rex default Cmd+P for Go to Anything
+- Context: `shift+cmd+f` was bound to `pane.go_to` to match WezTerm's workspaces manager; Rex already ships Go to Anything on Cmd+P, and Shift+Cmd+F has no Rex default (per the docs' Mac Actions table)
+- Decision: remove the `shift+cmd+f` binding; use Rex's default Cmd+P for Go to Anything
+- Alternatives: keep the WezTerm-style Cmd+Shift+F binding
+- Status: accepted
+
+## D-007 · 2026-12-05 · Remove Neovim-aware Cmd+C/Cmd+V, use Rex defaults
+- Context: Cmd+V sent `<leader>p` to Neovim, which types ` p` in insert mode, the `:` command line, picker prompts and `:terminal` (`<leader>p` is only mapped in normal/visual). A plain terminal paste works in every Neovim mode. With Cmd+V plain, only the Cmd+C → `<leader>y` shortcut was left
+- Decision: return to Rex defaults for now: delete `nvim_integration.lua`, its `require` in `init.lua`, and the `cmd+c`/`cmd+v` bindings. In Neovim, copy to the system clipboard with `<leader>y`; paste with Cmd+V or `<leader>p`. Revisit keybindings later
+- Alternatives: keep Neovim-aware Cmd+C and make Cmd+V a plain paste; keep both as is; set `clipboard=unnamedplus` in Neovim
+- Status: accepted

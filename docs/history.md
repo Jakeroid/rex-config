@@ -52,3 +52,13 @@ Template:
 - Did: added a Tasks section to `AGENTS.md` pointing to `docs/tasks/`; committed and pushed the review follow-ups, task files and Cmd+N change
 - Decisions: D-004
 - Next: try Cmd+N live; work through `docs/tasks/` (001, 002)
+
+## 2026-12-05 · Unbind Cmd+Shift+F
+- Did: removed the `shift+cmd+f` → `pane.go_to` binding from `keybindings.lua`; noted Cmd+P (Go to Anything) under Rex defaults; updated the Cmd+Shift+F row in `docs/wezterm-to-rex.md`
+- Decisions: D-006
+- Next: `rex config reload`, then try Cmd+P and confirm Cmd+Shift+F does nothing
+
+## 2026-12-05 · Return config to Rex defaults
+- Did: deleted `nvim_integration.lua`; removed its `require` from `init.lua` and the `cmd+c`/`cmd+v` bindings from `keybindings.lua` (now comments only); updated the Cmd+C/Cmd+V row in `docs/wezterm-to-rex.md`; put task 002 on hold
+- Decisions: D-007
+- Next: `rex config reload`; check that Cmd+C/Cmd+V copy/paste and that Cmd+V pastes in Neovim insert and normal mode; revisit keybindings later

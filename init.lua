@@ -4,5 +4,4 @@
 -- Appearance (font, theme, cursor, padding, tab bar) isn't configurable here;
 -- set it in Rex Settings. See docs/wezterm-to-rex.md.
 
-require("nvim_integration")
 require("keybindings")

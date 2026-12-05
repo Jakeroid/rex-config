@@ -10,9 +10,9 @@ Appearance is set in the Rex app's Settings, not in a file.
 
 | WezTerm | Rex | Status |
 |---|---|---|
-| Cmd+C / Cmd+V: `<leader>y` / `<leader>p` in (n)vim, else copy/paste | Custom actions `copy_or_send_leader_y`, `paste_or_send_leader_p` (`nvim_integration.lua`) | Drafted, not tried live |
+| Cmd+C / Cmd+V: `<leader>y` / `<leader>p` in (n)vim, else copy/paste | Rex default copy/paste; Neovim-aware actions removed for now, see D-007. In Neovim use `<leader>y` to copy to the system clipboard, Cmd+V or `<leader>p` to paste | Default, not bound |
 | Cmd+N: prompt for name, new workspace (or switch to it if it exists) | Rex default `session.new` (unnamed session, auto label); rename with `session.rename`, switch with Go to Anything. Custom action removed, see D-005 | Default, not bound |
-| Cmd+Shift+F: fuzzy workspaces + tabs | `pane.go_to` (Go to Anything) | Drafted |
+| Cmd+Shift+F: fuzzy workspaces + tabs | Rex default `pane.go_to` (Go to Anything) on Cmd+P; Cmd+Shift+F left unbound, see D-006 | Default, not bound |
 | Cmd+W: close pane (with confirm) | Rex default `client.close`; no confirm, but Cmd+Shift+T reopens | Default, not bound |
 | Cmd+Shift+N: new window | Rex default `client.window.new` | Default, not bound |
 | `local_settings.lua` overrides | Not ported; would only cover `init.lua` features | Skipped |

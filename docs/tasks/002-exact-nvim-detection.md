@@ -1,6 +1,6 @@
 # 002 · Exact Neovim process-name detection
 
-- Status: open
+- Status: on hold (`nvim_integration.lua` removed, see D-007)
 - Source: config review 2026-12-04, item 4
 - Problem: `nvim_integration.lua:19-20` uses `name:match("vim")`, a substring match. Any foreground program whose name contains "vim" is treated as Neovim, so Cmd+C / Cmd+V would send `<leader>y` / `<leader>p` to it instead of copying/pasting. Low risk, but loose.
 - Do: match exact names instead, e.g.
